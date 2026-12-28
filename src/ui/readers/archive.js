@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Copyright 2026 Wei Gaoyu. Source: https://github.com/WeiGaoyu/cyberloafing
+// Copyright 2026 Wei Gaoyu. Source: https://github.com/sa10wei/cyberloafing
 // Read selected members without extracting an archive to disk.
 const MiB = 1024 * 1024;
 export const limits = Object.freeze({

@@ -8,4 +8,4 @@
 
 Video cards and links that request a new tab now open in your floating window. Use Back to return to your feed. Pinning survives navigation and the pointer-leave delay responds faster. Resize the workspace to fold the ribbon, format text, add worksheets or line up slides with guides.
 
-[Windows x64 downloads](https://github.com/WeiGaoyu/cyberloafing/releases/latest) · [使用指南 / Pocket guide](docs/guide.md)
+[Windows x64 downloads](https://github.com/sa10wei/cyberloafing/releases/latest) · [使用指南 / Pocket guide](docs/guide.md)

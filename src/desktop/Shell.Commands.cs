@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Copyright 2026 Wei Gaoyu. Source: https://github.com/WeiGaoyu/cyberloafing
+// Copyright 2026 Wei Gaoyu. Source: https://github.com/sa10wei/cyberloafing
 using Microsoft.Win32;
 using Microsoft.Web.WebView2.Core;
 using System.Diagnostics;
@@ -426,7 +426,7 @@ internal sealed partial class Shell
     }
     static bool Official(out Uri? uri)
     {
-        return Uri.TryCreate(Catalog.Product.Repository, UriKind.Absolute, out uri) && uri.Scheme == "https" && uri.Host == "github.com" && uri.AbsolutePath.Trim('/') == "WeiGaoyu/cyberloafing";
+        return Uri.TryCreate(Catalog.Product.Repository, UriKind.Absolute, out uri) && uri.Scheme == "https" && uri.Host == "github.com" && uri.AbsolutePath.Trim('/') == "sa10wei/cyberloafing";
     }
     void OpenProject(bool releases)
     {

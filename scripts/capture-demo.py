@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-# Copyright 2026 Wei Gaoyu. Source: https://github.com/WeiGaoyu/cyberloafing
+# Copyright 2026 Wei Gaoyu. Source: https://github.com/sa10wei/cyberloafing
 """Build the interaction GIF from six frames photographed by Desktop.Acceptance."""
 from pathlib import Path
 import argparse

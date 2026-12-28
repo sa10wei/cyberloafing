@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: Apache-2.0
-# Copyright 2026 Wei Gaoyu. Source: https://github.com/WeiGaoyu/cyberloafing
+# Copyright 2026 Wei Gaoyu. Source: https://github.com/sa10wei/cyberloafing
 [CmdletBinding()]
 param([switch]$DisposableProfile)
 $ErrorActionPreference='Stop'
@@ -26,7 +26,7 @@ function Run-Wizard([string]$binary,[string[]]$flags) {
 }
 # Upgrade the checksum-pinned public installer on the disposable runner.
 $previousFile=Join-Path $qa 'published-setup.exe'
-$previousUrl='https://github.com/WeiGaoyu/cyberloafing/releases/download/v0.2.0/cyberloafing-0.2.0-windows-x64-setup.exe'
+$previousUrl='https://github.com/sa10wei/cyberloafing/releases/download/v0.2.0/cyberloafing-0.2.0-windows-x64-setup.exe'
 Invoke-WebRequest -Uri $previousUrl -OutFile $previousFile -MaximumRetryCount 3
 if((Get-FileHash -LiteralPath $previousFile -Algorithm SHA256).Hash -ne '1011B3ECCE76989A800F8739973212D105F3A979E2CC1D1F68F57AD10C62B645'){throw 'Published upgrade fixture digest mismatch.'}
 $oldTarget=Join-Path $qa 'First install'

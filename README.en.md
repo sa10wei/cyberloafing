@@ -1,11 +1,11 @@
 <p align="center"><img src="brand/logo-256.png" width="116" height="116" alt="Blue-haired mascot holding a mint fish"></p>
 <h1 align="center">cyberloafing</h1>
 <p align="center"><strong>A tiny desktop fish for the chapter between meetings.</strong><br>Watch an episode, sneak in a comic, and come back to the very same page.</p>
-<p align="center"><a href="https://github.com/WeiGaoyu/cyberloafing/actions/workflows/windows.yml"><img alt="Windows build" src="https://github.com/WeiGaoyu/cyberloafing/actions/workflows/windows.yml/badge.svg"></a> <a href="https://github.com/WeiGaoyu/cyberloafing/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/WeiGaoyu/cyberloafing?label=release&amp;color=417d73"></a> <a href="LICENSE"><img alt="Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-536778"></a></p>
-<p align="center"><a href="https://github.com/WeiGaoyu/cyberloafing/tree/metrics"><img alt="Stars" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FWeiGaoyu%2Fcyberloafing%2Fmetrics%2Fhistory.json&amp;query=%24.samples%5B-1%3A%5D.stars&amp;label=stars&amp;color=526b86"></a> <a href="https://github.com/WeiGaoyu/cyberloafing/tree/metrics"><img alt="Forks" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FWeiGaoyu%2Fcyberloafing%2Fmetrics%2Fhistory.json&amp;query=%24.samples%5B-1%3A%5D.forks&amp;label=forks&amp;color=477565"></a> <a href="https://github.com/WeiGaoyu/cyberloafing/tree/metrics"><img alt="Installer downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FWeiGaoyu%2Fcyberloafing%2Fmetrics%2Fhistory.json&amp;query=%24.samples%5B-1%3A%5D.downloads&amp;label=downloads&amp;color=73618c"></a></p>
+<p align="center"><a href="https://github.com/sa10wei/cyberloafing/actions/workflows/windows.yml"><img alt="Windows build" src="https://github.com/sa10wei/cyberloafing/actions/workflows/windows.yml/badge.svg"></a> <a href="https://github.com/sa10wei/cyberloafing/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/sa10wei/cyberloafing?label=release&amp;color=417d73"></a> <a href="LICENSE"><img alt="Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-536778"></a></p>
+<p align="center"><a href="https://github.com/sa10wei/cyberloafing/tree/metrics"><img alt="Stars" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsa10wei%2Fcyberloafing%2Fmetrics%2Fhistory.json&amp;query=%24.samples%5B-1%3A%5D.stars&amp;label=stars&amp;color=526b86"></a> <a href="https://github.com/sa10wei/cyberloafing/tree/metrics"><img alt="Forks" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsa10wei%2Fcyberloafing%2Fmetrics%2Fhistory.json&amp;query=%24.samples%5B-1%3A%5D.forks&amp;label=forks&amp;color=477565"></a> <a href="https://github.com/sa10wei/cyberloafing/tree/metrics"><img alt="Installer downloads" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsa10wei%2Fcyberloafing%2Fmetrics%2Fhistory.json&amp;query=%24.samples%5B-1%3A%5D.downloads&amp;label=downloads&amp;color=73618c"></a></p>
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.en.md">English</a></p>
-<p align="center"><strong><a href="https://github.com/WeiGaoyu/cyberloafing/releases/download/v0.3.0/cyberloafing-0.3.0-windows-x64-setup.exe">Download for Windows</a></strong> · <a href="https://github.com/WeiGaoyu/cyberloafing/releases/download/v0.3.0/cyberloafing-0.3.0-windows-x64-setup.zip">ZIP</a> · <a href="https://github.com/WeiGaoyu/cyberloafing/releases/download/v0.3.0/SHA256SUMS.txt">SHA-256</a></p>
-<p align="center"><a href="docs/guide.md">Pocket guide</a> · <a href="https://github.com/WeiGaoyu/cyberloafing/releases/latest">Release notes</a> · <a href="https://github.com/WeiGaoyu/cyberloafing/issues">Feedback</a></p>
+<p align="center"><strong><a href="https://github.com/sa10wei/cyberloafing/releases/download/v0.3.0/cyberloafing-0.3.0-windows-x64-setup.exe">Download for Windows</a></strong> · <a href="https://github.com/sa10wei/cyberloafing/releases/download/v0.3.0/cyberloafing-0.3.0-windows-x64-setup.zip">ZIP</a> · <a href="https://github.com/sa10wei/cyberloafing/releases/download/v0.3.0/SHA256SUMS.txt">SHA-256</a></p>
+<p align="center"><a href="docs/guide.md">Pocket guide</a> · <a href="https://github.com/sa10wei/cyberloafing/releases/latest">Release notes</a> · <a href="https://github.com/sa10wei/cyberloafing/issues">Feedback</a></p>
 
 ## Meet your desk fish
 
@@ -28,9 +28,9 @@ Use the dropdown beside **Home** to switch channels. Pin the window from its tit
 
 ## Around the fishpond
 
-![GitHub stars, forks and published installer downloads](https://raw.githubusercontent.com/WeiGaoyu/cyberloafing/metrics/trends.svg)
+![GitHub stars, forks and published installer downloads](https://raw.githubusercontent.com/sa10wei/cyberloafing/metrics/trends.svg)
 
-A daily job is scheduled for 03:17 UTC. Each download of a published EXE or ZIP counts once. [Raw observations](https://github.com/WeiGaoyu/cyberloafing/tree/metrics) · [Counting rules](docs/metrics.md)
+A daily job is scheduled for 03:17 UTC. Each download of a published EXE or ZIP counts once. [Raw observations](https://github.com/sa10wei/cyberloafing/tree/metrics) · [Counting rules](docs/metrics.md)
 
 ## Under the lid
 
@@ -38,4 +38,4 @@ A daily job is scheduled for 03:17 UTC. Each download of a published EXE or ZIP 
 
 [Pocket guide](docs/guide.md) · [Windows checks](docs/windows-acceptance.md) · [Design and art](docs/design-system.md) · [Contributing](CONTRIBUTING.md) · [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-Wei Gaoyu · [GitHub](https://github.com/WeiGaoyu/cyberloafing)
+Wei Gaoyu · [GitHub](https://github.com/sa10wei/cyberloafing)

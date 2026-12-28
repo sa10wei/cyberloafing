@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Copyright 2026 Wei Gaoyu. Source: https://github.com/WeiGaoyu/cyberloafing
+// Copyright 2026 Wei Gaoyu. Source: https://github.com/sa10wei/cyberloafing
 // An original EPUB 2 title with legacy NCX navigation and optional publisher content.
 const {deflateRawSync}=require('node:zlib');
 async function makeEpub2(cover){

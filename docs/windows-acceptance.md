@@ -46,7 +46,7 @@
 
 [窗口与编辑器结果](../tests/acceptance/evidence/windows.json) · [重启](../tests/acceptance/evidence/restart.json) · [系统事件](../tests/acceptance/evidence/system.json) · [网页交互](../tests/acceptance/evidence/webflow.json) · [性能](performance.md) · [导航](navigation-checks.md) · [数据边界](security-review.md)
 
-The tests use the production Shell and real WebView2 controls. Session-lock and disconnect notifications are delivered to their registered handler. Local interactive coverage is Windows 10 on two monitors. The release workflow covers a clean Windows Server runner, system registration, retained data, a changed program path, launching WebView2 and the graphical uninstall entry point. Physical Windows 11, DRM playback and third-party sign-in have separate environment requirements. [Windows build and installer](https://github.com/WeiGaoyu/cyberloafing/actions/workflows/windows.yml)
+The tests use the production Shell and real WebView2 controls. Session-lock and disconnect notifications are delivered to their registered handler. Local interactive coverage is Windows 10 on two monitors. The release workflow covers a clean Windows Server runner, system registration, retained data, a changed program path, launching WebView2 and the graphical uninstall entry point. Physical Windows 11, DRM playback and third-party sign-in have separate environment requirements. [Windows build and installer](https://github.com/sa10wei/cyberloafing/actions/workflows/windows.yml)
 
 ```powershell
 $qa = Join-Path ([IO.Path]::GetTempPath()) ('cyberloafing-acceptance-' + [guid]::NewGuid())

@@ -24,4 +24,4 @@ The build restores the locked dependencies, publishes self-contained `win-x64`, 
 
 在 Windows 工作流通过后，从该次运行取回 EXE、ZIP、SHA256SUMS.txt，用 `scripts/verify-release.ps1 -Directory` 验证。以同一提交创建稳定标签，上传三个资产，再用 `scripts/verify-release.ps1 -Public` 从公开下载地址重新核对。手动触发每日统计可更新下载记录。
 
-The disposable Windows runner installs a checksum-pinned published installer, upgrades it with the candidate under the same AppId and checks the saved draft after changing folders. It then launches the installed executable, checks the registered removal command, exercises the graphical uninstall entry point and verifies default data retention. [Windows workflow](https://github.com/WeiGaoyu/cyberloafing/actions/workflows/windows.yml)
+The disposable Windows runner installs a checksum-pinned published installer, upgrades it with the candidate under the same AppId and checks the saved draft after changing folders. It then launches the installed executable, checks the registered removal command, exercises the graphical uninstall entry point and verifies default data retention. [Windows workflow](https://github.com/sa10wei/cyberloafing/actions/workflows/windows.yml)

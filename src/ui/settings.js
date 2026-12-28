@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Copyright 2026 Wei Gaoyu. Source: https://github.com/WeiGaoyu/cyberloafing
+// Copyright 2026 Wei Gaoyu. Source: https://github.com/sa10wei/cyberloafing
 import { el, button, select, send, validUrl } from "./components.js";
 export function preferencesPanel({
   prefs: p,
